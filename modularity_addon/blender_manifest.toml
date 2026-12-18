@@ -1,0 +1,27 @@
+schema_version = "1.0.0"
+
+id = "modularity_addon"
+version = "1.0.0"
+name = "Modularity"
+tagline = "modular environment setup"
+maintainer = "C.M. 'Pappy' Johnson"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = [
+    "SPDX:GPL-3.0-or-later"
+]
+
+
+
+
+
+
+
+
+
+[build]
+paths_exclude_pattern = [
+    "i18n/lang/",
+]
+
+# [BlendCharm] Last Generated: 2026-12-15T16:34:02.977918843Z
