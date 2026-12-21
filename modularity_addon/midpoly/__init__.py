@@ -1,4 +1,5 @@
 import bpy
+
 from . import properties, operators, panels
 
 classes = (

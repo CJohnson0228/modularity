@@ -1,11 +1,12 @@
 import bmesh
 import bpy
 
-def generate_box(name, x_dim, y_dim, z_dim):
+
+def generate_box(name, x_dim, y_dim, z_dim, collection):
     # Build mesh vertices & faces
-    mesh = bpy.data.meshes.new(name=f'{name}_Data')
+    mesh = bpy.data.meshes.new(name=f"{name}_Data")
     obj = bpy.data.objects.new(name=name, object_data=mesh)
-    bpy.context.collection.objects.link(obj)
+    collection.objects.link(obj)
     obj.location = (0.0, 0.0, 0.0)
 
     bm = bmesh.new()
@@ -32,11 +33,12 @@ def generate_box(name, x_dim, y_dim, z_dim):
 
     return obj
 
-def generate_plane(name, x_dim, y_dim):
+
+def generate_plane(name, x_dim, y_dim, collection):
     # generate vertices and face
-    mesh = bpy.data.meshes.new(name=f'{name}_Data')
+    mesh = bpy.data.meshes.new(name=f"{name}_Data")
     obj = bpy.data.objects.new(name=name, object_data=mesh)
-    bpy.context.collection.objects.link(obj)
+    collection.objects.link(obj)
     obj.location = (0.0, 0.0, 0.0)
 
     bm = bmesh.new()

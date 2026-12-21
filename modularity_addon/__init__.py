@@ -3,11 +3,13 @@
 # Copyright (C) 2026 C.M. "Pappy" Johnson
 
 import bpy
+
 from . import engine
+from . import i18n
 from . import midpoly
 from . import modkit
 from . import properties
-from . import i18n
+
 
 def register():
     modkit.register()
@@ -23,6 +25,7 @@ def unregister():
     engine.unregister()
     midpoly.unregister()
     modkit.unregister()
+
 
 if __name__ == "__main__":
     register()

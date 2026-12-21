@@ -1,4 +1,4 @@
-def build_name(part, x,y,z):
+def build_name(part, x, y, z):
     x_cm = round(abs(x) * 100)
     y_cm = round(abs(y) * 100)
     z_cm = round(abs(z) * 100)
